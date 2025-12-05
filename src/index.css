@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+
+@layer base {
+  @font-face {
+    font-family: "Avenir";
+    src: url("./assets/fonts/avenir/Avenir-Heavy.ttf") format("truetype");
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+  }
+}
+
+@layer utilities {
+  /* Avenir Heavy */
+  .font-avenir {
+    font-family: "Avenir", sans-serif;
+    font-weight: 800;
+  }
+
+  /* DM Sans */
+  .font-dm {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 400;
+  }
+
+  /* Source Sans Pro */
+  .font-source {
+    font-family: "Source Sans Pro", sans-serif;
+     font-weight: 400;
+  }
+}
